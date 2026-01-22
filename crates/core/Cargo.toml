@@ -1,0 +1,23 @@
+[package]
+name = "lfip-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+# Internal crates
+lfip-model-runtime = { path = "../model-runtime" }
+lfip-vector-db = { path = "../vector-db" }
+lfip-data-processor = { path = "../data-processor" }
+
