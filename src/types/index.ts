@@ -56,8 +56,8 @@ export interface AgentResponse {
 }
 
 export interface Citation {
-  documentId: string;
-  chunkId: string;
+  document_id: string;
+  chunk_id: string;
   score: number;
   excerpt: string;
 }
@@ -74,5 +74,30 @@ export interface AgentDefinition {
   maxTokens: number;
   memory: MemoryConfig;
   plugins: string[];
+}
+
+export interface SystemInfo {
+  cpu_count: number;
+  cpu_usage: number;
+  total_memory: number;
+  used_memory: number;
+  available_memory: number;
+  memory_usage_percent: number;
+  total_disk: number;
+  used_disk: number;
+  available_disk: number;
+  disk_usage_percent: number;
+  os_name: string;
+  os_version: string;
+  hostname: string;
+  uptime: number;
+}
+
+export interface AppMetrics {
+  uptime_seconds: number;
+  total_agents: number;
+  running_agents: number;
+  total_collections: number;
+  total_documents: number;
 }
 

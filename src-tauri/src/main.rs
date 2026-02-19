@@ -9,6 +9,8 @@ use state::AppState;
 fn main() {
     tracing_subscriber::fmt::init();
 
+    commands::system::init_metrics();
+
     tauri::Builder::default()
         .manage(AppState::new())
         .invoke_handler(tauri::generate_handler![
@@ -39,8 +41,10 @@ fn main() {
             commands::filesystem::list_files,
             commands::filesystem::get_file_metadata,
             commands::filesystem::create_directory,
+            // System commands
+            commands::system::get_system_info,
+            commands::system::get_app_metrics,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
-
