@@ -222,13 +222,11 @@ Licensed under MIT OR Apache-2.0 — choose either at your option
 
 ---
 
-## ☕ Support
+## ⭐ Support
 
 If LFIP helps your work:
 
 <div align="center">
-
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/default-orange.png)](https://www.buymeacoffee.com/cc1a2b)
 
 **⭐ Star this repo** • **🐦 Follow [@cc1a2b](https://twitter.com/cc1a2b)** • **📢 Share with the local-first community**
 
