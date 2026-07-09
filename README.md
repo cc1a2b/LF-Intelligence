@@ -7,15 +7,15 @@
 [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=flat&logo=tauri)](https://tauri.app)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5+-3178C6?style=flat&logo=typescript)](https://www.typescriptlang.org)
-[![Privacy](https://img.shields.io/badge/privacy-first--class-success)](#-philosophy)
+[![Privacy](https://img.shields.io/badge/privacy-first--class-success)](#philosophy)
 
-**🏠 Local-First AI Agent Platform — Zero External Dependencies**
+**Local-First AI Agent Platform — Zero External Dependencies**
 
 *Build, deploy, and orchestrate AI agents entirely on your own infrastructure using your proprietary data — with no data ever leaving your premises.*
 
 </div>
 
-## 📖 About
+## About
 
 **LFIP** is a comprehensive, privacy-first platform enabling organizations and individuals to build, deploy, and orchestrate AI agents entirely on their own infrastructure using their proprietary data — with zero external dependencies for inference and data processing. It pairs a Rust core engine with a Tauri + React desktop app, a built-in vector database for RAG, and a plugin architecture for unlimited customization.
 
@@ -27,52 +27,52 @@
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
-- [About](#-about)
-- [Philosophy](#-philosophy)
-- [Features](#-features)
-- [Architecture](#-architecture)
-- [Installation](#-installation)
-- [Quick Start](#-quick-start)
-- [Project Structure](#-project-structure)
-- [Development](#-development)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Support](#-support)
+- [About](#about)
+- [Philosophy](#philosophy)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Project Structure](#project-structure)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+- [Support](#support)
 
 ---
 
-## 🎯 Philosophy
+## Philosophy
 
 LFIP is built on four uncompromising principles:
 
-1. **🔒 Privacy by Architecture** — data never leaves user premises
-2. **🔌 Extensibility First** — plugin-based architecture for unlimited customization
-3. **🚀 Production-Ready** — enterprise-grade performance and security
-4. **👨‍💻 Developer-Friendly** — both GUI and API interfaces
+1. **Privacy by Architecture** — data never leaves user premises
+2. **Extensibility First** — plugin-based architecture for unlimited customization
+3. **Production-Ready** — enterprise-grade performance and security
+4. **Developer-Friendly** — both GUI and API interfaces
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎯 Core Capabilities
-- **🏠 100% Local**: All computation happens on your infrastructure — inference, embedding, retrieval
-- **🔒 Privacy-First**: No data sent to external APIs, ever
-- **🔌 Extensible**: Plugin system for unlimited customization across data sources, models, and workflows
-- **🤖 Multi-Agent**: Orchestrate complex workflows with multiple coordinating agents
-- **📊 Vector Database**: Built-in RAG capabilities with persistent storage
-- **🎨 Modern UI**: Beautiful desktop application built with Tauri + React 19
+### Core Capabilities
+- **100% Local**: All computation happens on your infrastructure — inference, embedding, retrieval
+- **Privacy-First**: No data sent to external APIs, ever
+- **Extensible**: Plugin system for unlimited customization across data sources, models, and workflows
+- **Multi-Agent**: Orchestrate complex workflows with multiple coordinating agents
+- **Vector Database**: Built-in RAG capabilities with persistent storage
+- **Modern UI**: Beautiful desktop application built with Tauri + React 19
 
-### 🧠 Local-First Intelligence
+### Local-First Intelligence
 > **No outbound calls. No third-party telemetry. No vendor lock-in.**
 
-- **🎯 Embedded Inference**: Run open models entirely on-device or on-prem
-- **🏢 Vector RAG**: Built-in vector store with persistent local storage
-- **🧠 Document Processing**: Local PDF, Markdown, code, and structured data ingestion
-- **📊 Agent Orchestration**: Chain multiple agents into workflows that execute locally
+- **Embedded Inference**: Run open models entirely on-device or on-prem
+- **Vector RAG**: Built-in vector store with persistent local storage
+- **Document Processing**: Local PDF, Markdown, code, and structured data ingestion
+- **Agent Orchestration**: Chain multiple agents into workflows that execute locally
 
-### 🌐 Platform Architecture
+### Platform Architecture
 <details>
 <summary><strong>Four-layer stack — UI, orchestration, core engine, storage</strong></summary>
 
@@ -89,17 +89,17 @@ LFIP is built on four uncompromising principles:
 ```
 
 **Key crates:**
-- **🔧 `core`** — shared utilities and types
-- **🤖 `model-runtime`** — model inference engine (CPU + GPU paths)
-- **📊 `vector-db`** — local vector database for RAG
-- **📄 `data-processor`** — document ingestion and chunking
-- **🔒 `security`** — sandboxing, isolation, and policy enforcement
+- **`core`** — shared utilities and types
+- **`model-runtime`** — model inference engine (CPU + GPU paths)
+- **`vector-db`** — local vector database for RAG
+- **`data-processor`** — document ingestion and chunking
+- **`security`** — sandboxing, isolation, and policy enforcement
 
 </details>
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 .
@@ -121,7 +121,7 @@ LFIP is built on four uncompromising principles:
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 - **Rust** (latest stable) — [Install Rust](https://www.rust-lang.org/tools/install)
@@ -143,7 +143,7 @@ npm install
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Development server (hot-reload)
 ```bash
@@ -159,7 +159,7 @@ For detailed setup instructions, see [QUICKSTART.md](./QUICKSTART.md).
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 | Path | Purpose |
 |---|---|
@@ -174,7 +174,7 @@ For detailed setup instructions, see [QUICKSTART.md](./QUICKSTART.md).
 
 ---
 
-## 🔧 Development
+## Development
 
 ```bash
 # Frontend hot-reload
@@ -192,14 +192,14 @@ npm run tauri:build
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome.
 
-- **🐛 Report bugs** via [GitHub Issues](https://github.com/cc1a2b/LF-Intelligence/issues)
-- **💡 Suggest features** that respect the local-first, no-egress posture
-- **📝 Improve documentation**
-- **🔧 Submit pull requests** for new model adapters, plugins, or UI improvements
+- **Report bugs** via [GitHub Issues](https://github.com/cc1a2b/LF-Intelligence/issues)
+- **Suggest features** that respect the local-first, no-egress posture
+- **Improve documentation**
+- **Submit pull requests** for new model adapters, plugins, or UI improvements
 
 ### Development Setup
 ```bash
@@ -211,7 +211,7 @@ npm run tauri:dev
 
 ---
 
-## 📄 License
+## License
 
 LFIP is dual-licensed under **MIT OR Apache-2.0**. See [LICENSE](LICENSE) for details.
 
@@ -222,13 +222,13 @@ Licensed under MIT OR Apache-2.0 — choose either at your option
 
 ---
 
-## ⭐ Support
+## Support
 
 If LFIP helps your work:
 
 <div align="center">
 
-**⭐ Star this repo** • **🐦 Follow [@cc1a2b](https://twitter.com/cc1a2b)** • **📢 Share with the local-first community**
+**Star this repo** • **Follow [@cc1a2b](https://twitter.com/cc1a2b)** • **Share with the local-first community**
 
 </div>
 
@@ -236,8 +236,8 @@ If LFIP helps your work:
 
 <div align="center">
 
-**🏠 LFIP — Local-First AI Agent Platform**
+**LFIP — Local-First AI Agent Platform**
 
-*Built with ❤️ by [cc1a2b](https://github.com/cc1a2b) for those who own their data*
+*Built with by [cc1a2b](https://github.com/cc1a2b) for those who own their data*
 
 </div>
