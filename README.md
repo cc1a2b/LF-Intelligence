@@ -238,6 +238,6 @@ If LFIP helps your work:
 
 **LFIP — Local-First AI Agent Platform**
 
-*Built with by [cc1a2b](https://github.com/cc1a2b) for those who own their data*
+*Built by [cc1a2b](https://github.com/cc1a2b) for those who own their data*
 
 </div>
